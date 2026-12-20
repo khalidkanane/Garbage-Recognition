@@ -1,0 +1,37 @@
+# ===== Core Deep Learning =====
+tensorflow==2.15.0
+keras==2.15.0
+
+# ===== Data Handling =====
+numpy==1.26.4
+pandas==2.2.2
+
+# ===== Image Processing =====
+opencv-python==4.9.0.80
+Pillow==10.3.0
+scikit-image==0.23.2
+
+# ===== Machine Learning & Metrics =====
+scikit-learn==1.4.2
+
+# ===== Visualization =====
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# ===== Notebooks =====
+jupyter==1.0.0
+notebook==7.2.0
+ipykernel==6.29.4
+
+# ===== Progress Bars & Utilities =====
+tqdm==4.66.4
+
+# ===== Deployment / Demo App =====
+streamlit==1.35.0
+
+# ===== Optional: Grad-CAM & Explainability =====
+# (tf-keras-vis already works with the Keras above)
+tf-keras-vis==0.8.6
+
+# ===== Model Conversion (TFLite for Raspberry Pi, optional) =====
+# (already bundled with TensorFlow — no extra install needed)
