@@ -9,7 +9,7 @@ import urllib.request
 IMG_SIZE = (224, 224)
 CLASS_NAMES = ["cardboard", "glass", "metal", "paper", "plastic", "trash"]
 MODEL_PATH = "../models/transfer.h5"
-MODEL_URL = "https://github.com/khalidkanane/garbage-recognition/raw/main/models/transfer.h5"
+MODEL_URL = "https://github.com/khalidkanane/Garbage-Recognition/blob/main/models/transfer.h5"
 
 
 st.title("🗑️ Garbage Classifier")

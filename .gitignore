@@ -5,11 +5,7 @@ data/
 *.png
 !outputs/figures/*.png
 
-# ===== Models (too large) =====
-models/
-*.h5
-*.tflite
-*.pth
+
 
 # ===== Outputs / logs =====
 outputs/logs/
