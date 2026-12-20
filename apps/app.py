@@ -4,13 +4,26 @@ from PIL import Image
 import numpy as np, tensorflow as tf
 from tensorflow.keras.preprocessing import image
 import os
+import urllib.request
 
 IMG_SIZE = (224, 224)
 CLASS_NAMES = ["cardboard", "glass", "metal", "paper", "plastic", "trash"]
 MODEL_PATH = "../models/transfer.h5"
+MODEL_URL = "https://github.com/khalidkanane/garbage-recognition/raw/main/models/transfer.h5"
+
 
 st.title("🗑️ Garbage Classifier")
-model = tf.keras.models.load_model(MODEL_PATH)
+
+
+
+
+@st.cache_resource
+def load_model():
+    if not os.path.isfile(MODEL_PATH) or os.path.getsize(MODEL_PATH) < 1024 * 1024:
+        urllib.request.urlretrieve(MODEL_URL, MODEL_PATH)
+    return tf.keras.models.load_model(MODEL_PATH, compile=False)
+
+model = load_model()
 
 uploaded = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png"])
 if uploaded:
