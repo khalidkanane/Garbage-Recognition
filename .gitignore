@@ -5,7 +5,12 @@ data/
 *.png
 !outputs/figures/*.png
 
+# ===== Models (too large) =====
 
+models/baseline.h5
+models/baseline_cnn.h5
+models/mobilenetv2_finetuned.h5
+models/model.tflite
 
 # ===== Outputs / logs =====
 outputs/logs/
