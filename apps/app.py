@@ -11,7 +11,7 @@ CLASS_NAMES = ["cardboard", "glass", "metal", "paper", "plastic", "trash"]
 
 APP_ROOT = Path(__file__).resolve().parent
 MODEL_PATH = str(APP_ROOT.parent / "models" / "transfer.h5")
-MODEL_URL = "https://github.com/khalidkanane/Garbage-Recognition/raw/models/transfer.h5"
+MODEL_URL = "https://github.com/khalidkanane/Garbage-Recognition/tree/main/models/transfer.h5?raw=true"
 
 @st.cache_resource
 def load_model():
